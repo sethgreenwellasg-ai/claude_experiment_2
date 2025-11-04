@@ -1,0 +1,17 @@
+{
+  "earnings": {
+    "name": "Earnings - Predictive Linguistics Web Bot",
+    "description": "Uses Clif High-inspired predictive linguistics to scan X.com and multi-platform social discourse (Reddit, Stocktwits, YouTube, LinkedIn, etc.) for prescient language patterns around earnings events. Applies Jim Simons-style analytical rigor for high-confidence stock move predictions.",
+    "file": "Earnings.txt"
+  },
+  "technical": {
+    "name": "Technical Analysis",
+    "description": "Technical analysis focused predictions (placeholder - add your prompt)",
+    "file": "Technical.txt"
+  },
+  "fda_approval": {
+    "name": "FDA Approval Events",
+    "description": "Analyzes sentiment and signals around FDA approval events (placeholder - add your prompt)",
+    "file": "FDA_Approval.txt"
+  }
+}
